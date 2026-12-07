@@ -19,7 +19,7 @@ MassLink 是一个可自托管的 MaaS 运营台。它把模型和 Agent 接入�
 需要 Node.js 24 或更高版本。
 
 ```sh
-git clone https://github.com/Alice-Marx/MassLinkMaaS.git
+git clone https://github.com/Alice-Marx/MassLink-MaaS.git
 cd MassLinkMaaS
 npm ci
 npm run dev
